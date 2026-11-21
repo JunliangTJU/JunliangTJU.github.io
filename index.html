@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="张钧亮的个人学术主页。天津大学电子信息硕士研究生，研究方向为智能体驱动的具身智能。">
+    <title>张钧亮 · 学术主页</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#about">跳转到个人简介</a>
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="site-name" href="#">张钧亮 <span lang="en">Junliang Zhang</span></a>
+        <nav class="site-nav" aria-label="页面导航">
+          <a href="#about">简介</a>
+          <a href="#research">研究</a>
+          <a href="#projects">项目</a>
+          <a href="#experience">经历</a>
+          <a href="#awards">获奖</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="home-layout">
+      <aside class="profile" aria-labelledby="page-title">
+        <div class="profile-inner">
+          <figure class="portrait">
+            <img src="assets/portrait.jpg" alt="张钧亮的照片" width="227" height="319" fetchpriority="high">
+          </figure>
+          <div class="profile-identity">
+            <h1 id="page-title">张钧亮</h1>
+            <p class="profile-name" lang="en">Junliang Zhang</p>
+            <p class="profile-role">天津大学 · 硕士研究生</p>
+            <p class="profile-department">自动化学院 · 电子信息</p>
+          </div>
+          <div class="profile-links">
+            <a href="mailto:jlzhang2025@tju.edu.cn">jlzhang2025@tju.edu.cn</a>
+          </div>
+        </div>
+      </aside>
+
+      <main class="content">
+        <div class="overview">
+          <section class="section" id="about" aria-labelledby="about-title" tabindex="-1">
+            <h2 id="about-title">个人简介</h2>
+            <p>我目前在天津大学自动化学院攻读电子信息硕士，师从彭勃老师。我的研究方向是<strong>智能体驱动的具身智能</strong>，关注机器人如何利用环境感知与执行反馈，完成任务并积累可复用的经验。</p>
+            <ul class="research-list" aria-label="研究兴趣">
+              <li>具身智能与机器人学习</li>
+              <li>三维场景理解</li>
+              <li>抓取与运动生成</li>
+            </ul>
+          </section>
+        </div>
+
+        <section class="section panel" id="research" aria-labelledby="research-title">
+          <h2 id="research-title">研究与论文</h2>
+          <article class="publication">
+            <p class="entry-meta"><span class="status">在投</span> CVPR 2027 <span aria-hidden="true">·</span> 共同第一作者</p>
+            <h3 lang="en">LoopROS: A Dual Recursive Self-Improvement Loops of Robotic Operating System Based on Functional Constraints and Trajectory Tuning</h3>
+            <p class="entry-summary">设计机器人双循环自改进框架，用功能约束和视觉反馈指导回合内的失败恢复与分段轨迹调优，并在跨回合执行中积累和复用经验。方法在 RoboDojo 基准和三项实机任务中完成验证。</p>
+          </article>
+          <article class="publication">
+            <p class="entry-meta"><span class="status">在投</span> ICRA 2027 <span aria-hidden="true">·</span> 第一作者</p>
+            <h3 lang="en">Aerial 3D-SGAgent: A Scene-Graph Agent Harness for Aerial 3D Visual Question Answering</h3>
+            <p class="entry-summary">将可查询的三维场景图作为无人机视觉问答的环境接口，让智能体按需调用场景图查询和位姿计算工具，为视觉语言模型提供可复算的三维证据。使用公开 UAVScenes 数据及自研平台采集的飞行数据进行验证。</p>
+          </article>
+        </section>
+
+        <section class="section panel" id="projects" aria-labelledby="projects-title">
+          <h2 id="projects-title">项目经历</h2>
+          <article class="publication">
+            <p class="entry-meta">2026 中兴捧月具身智能决赛优胜奖</p>
+            <h3><span lang="en">GraspFlow</span> · 混合抓取运动生成</h3>
+            <p class="entry-summary">基于单帧 RGB-D 图像和自然语言指令生成手部抓取动画。系统先在体素栅格中用 A* 规划手掌避障路径，再由视觉语言动作模型生成手指闭合序列，最后拼接为完整的抓取动作。</p>
+          </article>
+          <article class="publication">
+            <p class="entry-meta">2026 年宣怀杯创新创业大赛三等奖 · 核心技术负责人</p>
+            <h3><span lang="en">EduClaw</span> · 儿童具身智能教育互动系统</h3>
+            <p class="entry-summary">搭建结合桌面机械臂、相机、智能体和视觉语言动作模型的互动原型。负责机械臂控制、视觉识别及任务编排，实现棋局识别、机械臂落子对弈和实时反馈。</p>
+          </article>
+        </section>
+
+        <section class="section panel" id="awards" aria-labelledby="awards-title">
+          <h2 id="awards-title">代表性荣誉</h2>
+          <ul class="awards-list">
+            <li>天津大学新生特等奖学金</li>
+            <li>第十八届全国大学生智能汽车竞赛智能仓储创意组全国总决赛一等奖（2023，核心成员）</li>
+            <li>第二十二届全国大学生机器人大赛（ROBOCON）吴哥之花赛二等奖（2023，队长）</li>
+            <li>东北大学秦皇岛分校优秀毕业生、优秀学生干部标兵</li>
+          </ul>
+        </section>
+      </main>
+
+      <aside class="section panel experience" id="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title">教育与研究经历</h2>
+        <ol class="news-list">
+          <li>
+            <p class="experience-date"><time datetime="2025-09">2025.09</time> – 至今</p>
+            <h3>天津大学</h3>
+            <p>自动化学院 · 电子信息硕士</p>
+          </li>
+          <li>
+            <p class="experience-date"><time datetime="2024-11">2024.11</time> – <time datetime="2025-08">2025.08</time></p>
+            <h3>清华大学苏州汽车研究院</h3>
+            <p>科研实习 · SLAM 与 3D Gaussian Splatting</p>
+            <p>参与三维重建与自主降落项目，负责多传感器数据预处理、融合与对比实验。</p>
+          </li>
+          <li>
+            <p class="experience-date"><time datetime="2021-09">2021.09</time> – <time datetime="2025-06">2025.06</time></p>
+            <h3>东北大学</h3>
+            <p>通信工程本科 · Robo-控机器人实验室队长</p>
+          </li>
+        </ol>
+      </aside>
+    </div>
+
+    <footer class="site-footer">
+      <p>© 2026 张钧亮 <span aria-hidden="true">·</span> <a href="https://github.com/ZheminHuang/academic-homepage-template">学术主页模板</a></p>
+    </footer>
+  </body>
+</html>
