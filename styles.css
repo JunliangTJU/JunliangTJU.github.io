@@ -102,23 +102,14 @@ h3 {
 }
 
 .site-name {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 12px;
   font-size: 1.125rem;
   font-weight: 700;
-}
-
-.site-name span {
-  color: #cedbe8;
-  font-size: 0.875rem;
-  font-weight: 500;
 }
 
 .site-nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px clamp(12px, 2.1vw, 30px);
+  gap: 4px clamp(6px, 2.1vw, 30px);
 }
 
 .site-nav a {
@@ -183,18 +174,12 @@ h3 {
 }
 
 .profile h1 {
-  margin-bottom: 1px;
+  margin-bottom: 7px;
   font-size: 1.625rem;
 }
 
-.profile-name {
-  margin-bottom: 13px;
-  color: var(--muted);
-  font-size: 0.9375rem;
-}
-
 .profile-role,
-.profile-department {
+.profile-university {
   margin-bottom: 0;
   font-size: 0.875rem;
 }
@@ -203,7 +188,7 @@ h3 {
   font-weight: 650;
 }
 
-.profile-department {
+.profile-university {
   color: var(--muted);
 }
 
@@ -436,6 +421,16 @@ h3 {
 
   .section {
     padding: 20px 18px;
+  }
+}
+
+@media (max-width: 359px) {
+  .site-nav {
+    column-gap: 4px;
+  }
+
+  .site-nav a {
+    font-size: 0.875rem;
   }
 }
 
