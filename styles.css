@@ -1,13 +1,16 @@
 :root {
   color-scheme: light;
-  --background: #f3f6f9;
+  --background: #f0f6fc;
   --surface: #fff;
-  --text: #213246;
-  --muted: #54667a;
-  --line: #dce5ee;
-  --link: #0b625e;
-  --accent: #12645d;
-  --tint: #eaf5f2;
+  --text: #172e45;
+  --muted: #47617b;
+  --line: #d2e2f1;
+  --link: #075da5;
+  --link-hover: #00345f;
+  /* Peiyang Blue sampled from Tianjin University's school identity page. */
+  --accent: #004b87;
+  --tint: #e6f1fc;
+  --on-accent-highlight: #cce7ff;
   --frame-radius: 16px;
   --layout-width: 1280px;
 }
@@ -36,7 +39,7 @@ a {
 }
 
 a:hover {
-  color: #08413e;
+  color: var(--link-hover);
 }
 
 :focus-visible {
@@ -73,7 +76,8 @@ h3 {
 
 .site-header {
   color: #fff;
-  background: #162b43;
+  background: var(--accent);
+  border-bottom: 3px solid #87b6df;
 }
 
 .site-header-inner,
@@ -98,7 +102,7 @@ h3 {
 }
 
 .site-header a:focus-visible {
-  outline-color: #a6e5d8;
+  outline-color: var(--on-accent-highlight);
 }
 
 .site-name {
@@ -120,7 +124,7 @@ h3 {
 }
 
 .site-nav a:hover {
-  color: #a6e5d8;
+  color: var(--on-accent-highlight);
 }
 
 .home-layout {
@@ -189,7 +193,7 @@ h3 {
 }
 
 .profile-university {
-  color: var(--muted);
+  color: var(--accent);
 }
 
 .profile-links {
