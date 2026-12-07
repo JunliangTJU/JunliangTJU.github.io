@@ -8,6 +8,10 @@
   --kx-title: #002b5c;
   --kx-soft: #e9eef5;
   --kx-card: #fbfcfe;
+  /* Accent: light blue in place of the template's yellow highlight, paired
+     with Peiyang Blue as the primary colour. */
+  --kx-hl: #7fb6e8;
+  --kx-on-hl: #06213f;
   --global-base-color: #00539b;
   --global-link-color: #00539b;
   --global-link-color-hover: #003d73;
@@ -23,7 +27,8 @@ html[data-theme=dark] {
   --kx-soft: #3a3f47;
   --kx-card: #414141;
   --kx-muted: #b8b2c0;
-  --kx-on-hl: #002b5c;
+  --kx-hl: #7fb6e8;
+  --kx-on-hl: #0d1720;
 }
 
 /* Research-interest chips: the template resolves these variables against its
@@ -57,7 +62,7 @@ html[data-theme=dark] .sidebar .author__bio + .author__bio {
   width: 100%;
   height: 100%;
   background: #002b5c;
-  color: #ffdc1e;
+  color: #a9d3f5;
   font-size: 0.85em;
   font-weight: 700;
   letter-spacing: 0.06em;
