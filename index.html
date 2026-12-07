@@ -16,7 +16,7 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/css/main.css">
 <link rel="stylesheet" href="assets/css/fontawesome.css">
-<link rel="stylesheet" href="assets/css/site.css?v=5">
+<link rel="stylesheet" href="assets/css/site.css?v=6">
 <script>
   /* Apply the saved language and colour theme before the body is parsed,
      so the first paint already has the right values. */
@@ -235,9 +235,13 @@
                 <span lang="en">Research Intern</span>
                 <span lang="zh-CN">研究实习生</span>
               </p>
+              <p class="project-title">
+                <span lang="en">eVTOL Landing Perception · Precise Landing-Site Assessment for a Wheeled Fly-Drive Vehicle</span>
+                <span lang="zh-CN">eVTOL 降落感知 · 轮式飞行汽车精准落点评估</span>
+              </p>
               <p class="desc">
-                <span lang="en">Worked on a 3D reconstruction and autonomous landing project. I preprocessed and fused multi-sensor data, and ran comparative experiments on SLAM and 3D Gaussian Splatting.</span>
-                <span lang="zh-CN">参与三维重建与自主降落项目，负责多传感器数据的预处理与融合，并开展 SLAM 与三维高斯泼溅的对比实验。</span>
+                <span lang="en">Built the landing perception for a wheeled eVTOL: touchdown needs ground support under the chassis and clearance around the rotors, which turns &ldquo;where to put down&rdquo; into a mapping problem. I calibrated and time-synchronised the LiDAR–camera–IMU rig, reconstructed the scene as a LiDAR-guided 3D Gaussian field — LiDAR depth drives the sampling density, a stability check removes points that move — and scored candidate footprints on surface flatness, projected support area and obstacle clearance. Tuned and validated on NTU VIRAL plus two outdoor scenes collected with the prototype.</span>
+                <span lang="zh-CN">为轮式 eVTOL 搭建降落感知：它的触地需要底盘下方有地面支撑、旋翼周围有净空，因此“落在哪里”本质上是一个建图问题。我完成 LiDAR、相机与 IMU 的标定和时间同步，把场景重建为 LiDAR 引导的三维高斯场——由 LiDAR 深度决定采样密度，并做稳定性检查剔除运动点——再按地表平整度、投影支撑面积与障碍物净空对候选落点打分。在 NTU VIRAL 与两组自采室外场景上完成调参与验证。</span>
               </p>
             </div>
           </div>
