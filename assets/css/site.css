@@ -55,17 +55,11 @@ html[data-theme=dark] .sidebar .author__bio + .author__bio {
   color: #b8b2c0;
 }
 
-/* Institution wordmarks in the entry logo squares. */
-.home .text-logo {
-  display: grid;
-  place-items: center;
-  width: 100%;
-  height: 100%;
-  background: #002b5c;
-  color: #a9d3f5;
-  font-size: 0.85em;
-  font-weight: 700;
-  letter-spacing: 0.06em;
+/* Institution emblems in the entry logo tiles. The files in images/logos are
+   trimmed and squared, so a uniform inset keeps them optically consistent. */
+.home .entry-logo img {
+  padding: 4px;
+  border-radius: 14px;
 }
 
 /* Paper entries without a thumbnail take the full width instead of the
