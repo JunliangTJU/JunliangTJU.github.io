@@ -1,7 +1,11 @@
 # Junliang Zhang — Academic Homepage
 
-A single-page static site for my academic homepage. Open `index.html` in a browser
-to preview it locally; there is no build step and no dependency to install.
+A single-page static site for my academic homepage, live at
+<https://kevin192737.github.io/>. Open `index.html` in a browser to preview it
+locally; there is no build step and no dependency to install.
+
+Hosting: GitHub Pages serves the `main` branch root, so any push to `main`
+publishes within a minute or two. `.nojekyll` disables Jekyll processing.
 
 ## Structure
 
@@ -14,6 +18,7 @@ assets/css/site.css           Local overrides: palette, full-width paper entries
 assets/webfonts/              Font Awesome webfonts used by the icon classes
 assets/portrait.jpg           Original portrait, 600x800
 images/profile.jpg            Square crop used as the sidebar avatar
+images/logos/                 University emblems (256x256 PNG, white background)
 ```
 
 ## Editing content
