@@ -38,6 +38,13 @@ html[data-theme=dark] .home .chip {
   color: #9ecbf2 !important;
 }
 
+/* The template caps the sidebar portrait at 175px inside a 250px column,
+   which leaves the author block looking undersized. */
+.sidebar .author__avatar img {
+  max-width: 225px;
+  width: 100%;
+}
+
 /* Institution wordmarks in the entry logo squares. */
 .home .text-logo {
   display: grid;
