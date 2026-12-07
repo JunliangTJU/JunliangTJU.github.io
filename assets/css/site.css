@@ -38,6 +38,18 @@ html[data-theme=dark] .home .chip {
   color: #9ecbf2 !important;
 }
 
+/* Sidebar second line: lab affiliation, set below the role as secondary text. */
+.sidebar .author__bio + .author__bio {
+  margin-top: -0.2em;
+  margin-bottom: 0.9em;
+  font-size: 0.85em;
+  color: #6f6b77;
+}
+
+html[data-theme=dark] .sidebar .author__bio + .author__bio {
+  color: #b8b2c0;
+}
+
 /* Institution wordmarks in the entry logo squares. */
 .home .text-logo {
   display: grid;
