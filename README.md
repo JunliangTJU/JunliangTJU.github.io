@@ -1,7 +1,7 @@
 # Junliang Zhang — Academic Homepage
 
 A single-page static site for my academic homepage, live at
-<https://kevin192737.github.io/>. Open `index.html` in a browser to preview it
+<https://junliangtju.github.io/>. Open `index.html` in a browser to preview it
 locally; there is no build step and no dependency to install.
 
 Hosting: GitHub Pages serves the `main` branch root, so any push to `main`
