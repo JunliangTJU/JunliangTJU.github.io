@@ -81,6 +81,33 @@ html[data-theme=dark] .home .stack {
   color: #b8b2c0;
 }
 
+/* Visit counter line in the footer; hidden until the service answers. */
+.visit-stats {
+  margin: 0.55rem 0 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+  color: #8a8494;
+}
+
+.visit-stats strong {
+  font-weight: 600;
+  color: #00539b;
+  font-variant-numeric: tabular-nums;
+}
+
+.visit-stats .visit-sep {
+  margin: 0 0.35rem;
+  opacity: 0.6;
+}
+
+html[data-theme=dark] .visit-stats {
+  color: #a49ea9;
+}
+
+html[data-theme=dark] .visit-stats strong {
+  color: #7fb6e8;
+}
+
 /* The masthead uses a table layout that cannot wrap; on narrow screens let
    the links flow onto a second row instead of overflowing. */
 @media (max-width: 760px) {

@@ -16,7 +16,7 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/css/main.css">
 <link rel="stylesheet" href="assets/css/fontawesome.css">
-<link rel="stylesheet" href="assets/css/site.css?v=4">
+<link rel="stylesheet" href="assets/css/site.css?v=5">
 <script>
   /* Apply the saved language and colour theme before the body is parsed,
      so the first paint already has the right values. */
@@ -330,6 +330,13 @@
       <span lang="en">&copy; 2026 Junliang Zhang. Built on <a href="https://github.com/academicpages/academicpages.github.io">Academic Pages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/">Minimal Mistakes</a> (MIT License).</span>
       <span lang="zh-CN">&copy; 2026 张钧亮。基于 <a href="https://github.com/academicpages/academicpages.github.io">Academic Pages</a>（<a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/">Minimal Mistakes</a> 的分支）搭建，MIT 许可。</span>
     </div>
+    <p class="visit-stats" id="visit-stats" hidden>
+      <span lang="en">Visits</span><span lang="zh-CN">总访问量</span>
+      <strong id="visit-pv">–</strong>
+      <span class="visit-sep">·</span>
+      <span lang="en">Visitors</span><span lang="zh-CN">访客数</span>
+      <strong id="visit-uv">–</strong>
+    </p>
   </footer>
 </div>
 
@@ -361,6 +368,25 @@
         try { localStorage.setItem('site-theme', dark ? 'light' : 'dark'); } catch (e) {}
         syncThemeIcon();
       });
+    }
+
+    /* Visit counter. Loaded through JSONP from busuanzi so that the line simply
+       stays hidden when the service is unreachable. */
+    var stats = document.getElementById('visit-stats');
+    if (stats) {
+      var cb = 'bzcb_' + Math.random().toString(36).slice(2);
+      window[cb] = function (data) {
+        if (!data || typeof data.site_pv !== 'number') return;
+        var pv = document.getElementById('visit-pv');
+        var uv = document.getElementById('visit-uv');
+        if (pv) pv.textContent = data.site_pv.toLocaleString('en-US');
+        if (uv) uv.textContent = (data.site_uv || 0).toLocaleString('en-US');
+        stats.hidden = false;
+      };
+      var probe = document.createElement('script');
+      probe.src = 'https://busuanzi.ibruce.info/busuanzi?jsonpCallback=' + cb;
+      probe.async = true;
+      document.body.appendChild(probe);
     }
   })();
 </script>
