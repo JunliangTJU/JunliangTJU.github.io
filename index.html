@@ -371,7 +371,12 @@
     }
 
     /* Visit counter. Loaded through JSONP from busuanzi so that the line simply
-       stays hidden when the service is unreachable. */
+       stays hidden when the service is unreachable.
+
+       COUNT_BASE_PV / COUNT_BASE_UV are display offsets you control: the page
+       shows (offset + real count). Set them to 0 to show the raw numbers. */
+    var COUNT_BASE_PV = 0;
+    var COUNT_BASE_UV = 0;
     var stats = document.getElementById('visit-stats');
     if (stats) {
       var cb = 'bzcb_' + Math.random().toString(36).slice(2);
@@ -379,8 +384,8 @@
         if (!data || typeof data.site_pv !== 'number') return;
         var pv = document.getElementById('visit-pv');
         var uv = document.getElementById('visit-uv');
-        if (pv) pv.textContent = data.site_pv.toLocaleString('en-US');
-        if (uv) uv.textContent = (data.site_uv || 0).toLocaleString('en-US');
+        if (pv) pv.textContent = (COUNT_BASE_PV + data.site_pv).toLocaleString('en-US');
+        if (uv) uv.textContent = (COUNT_BASE_UV + (data.site_uv || 0)).toLocaleString('en-US');
         stats.hidden = false;
       };
       var probe = document.createElement('script');
