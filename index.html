@@ -1,129 +1,364 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Junliang Zhang is a master's student in Electronic Information at Tianjin University who studies agent-driven embodied intelligence.">
-    <title>Junliang Zhang | Academic Homepage</title>
-    <link rel="stylesheet" href="styles.css?v=3">
-  </head>
-  <body>
-    <a class="skip-link" href="#about">Skip to the bio</a>
-    <header class="site-header">
-      <div class="site-header-inner">
-        <a class="site-name" href="#">Junliang Zhang</a>
-        <nav class="site-nav" aria-label="Main navigation">
-          <a href="#about">About</a>
-          <a href="#research">Research</a>
-          <a href="#projects">Projects</a>
-          <a href="#experience">Experience</a>
-          <a href="#awards">Awards</a>
-        </nav>
-      </div>
-    </header>
-
-    <div class="home-layout">
-      <aside class="profile" aria-labelledby="page-title">
-        <div class="profile-inner">
-          <figure class="portrait">
-            <img src="assets/portrait.jpg?v=2" alt="Portrait of Junliang Zhang" width="600" height="800" fetchpriority="high">
-          </figure>
-          <div class="profile-identity">
-            <h1 id="page-title">Junliang Zhang</h1>
-            <p class="profile-role">Master’s Student</p>
-            <p class="profile-university">Tianjin University</p>
-          </div>
-          <div class="profile-links">
-            <a href="mailto:jlzhang2025@tju.edu.cn">jlzhang2025@tju.edu.cn</a>
-          </div>
-        </div>
-      </aside>
-
-      <main class="content">
-        <div class="overview">
-          <section class="section" id="about" aria-labelledby="about-title" tabindex="-1">
-            <h2 id="about-title">About Me</h2>
-            <p>I am a master’s student in Electronic Information at Tianjin University’s School of Electrical and Information Engineering, advised by Bo Peng. My research focuses on <strong>agent-driven embodied intelligence</strong>. I study how robots can use perception and feedback from their actions to complete tasks and reuse what they learn.</p>
-            <ul class="research-list" aria-label="Research interests">
-              <li>Embodied Intelligence and Robot Learning</li>
-              <li>3D Scene Understanding</li>
-              <li>Grasping and Motion Generation</li>
-            </ul>
-          </section>
-        </div>
-
-        <section class="section panel" id="research" aria-labelledby="research-title">
-          <h2 id="research-title">Research and Publications</h2>
-          <article class="publication">
-            <p class="entry-meta">
-              <span class="status">Preprint</span>
-              <time datetime="2026-11-18">Nov 18, 2026</time>
-              <span aria-hidden="true">·</span>
-              <span>† Co-first authors</span>
-              <span aria-hidden="true">·</span>
-              <span>Under review at CVPR 2027</span>
-            </p>
-            <h3><a href="https://www.preprints.org/manuscript/202611.1563">LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints</a></h3>
-            <p class="entry-summary"><small>Meilin Suo<sup>†</sup>, Jun Xie<sup>†</sup>, <strong>Junliang Zhang<sup>†</sup></strong>, Huanxu Lin, Yangguang Sun, Zechen Bai, Xiaoguang Ma</small></p>
-            <p class="entry-summary">LoopROS is a recursive self-improvement framework designed for deployment on physical robots. It uses in-context learning to apply logical constraints when selecting trajectory segments, evaluating outcomes, and reusing experience. It tunes trajectories segment by segment to reduce accumulated execution error. We evaluated the framework on the RoboDojo benchmark and in experiments with real robots.</p>
-          </article>
-          <article class="publication">
-            <p class="entry-meta"><span class="status">Under Review</span> ICRA 2027 <span aria-hidden="true">·</span> First author</p>
-            <h3>Aerial 3D-SGAgent: A Scene-Graph Agent Harness for Aerial 3D Visual Question Answering</h3>
-            <p class="entry-summary">Aerial 3D-SGAgent uses a queryable 3D scene graph for visual question answering from UAV observations. The agent queries the graph and computes poses as needed to give a vision-language model geometric evidence that can be independently recomputed. We evaluated the approach on the public UAVScenes dataset and on flight data collected with our own platform.</p>
-          </article>
-        </section>
-
-        <section class="section panel" id="projects" aria-labelledby="projects-title">
-          <h2 id="projects-title">Projects</h2>
-          <article class="publication">
-            <p class="entry-meta">2026 ZTE Global Elite Challenge · Merit Award, Embodied Intelligence Finals</p>
-            <h3>GraspFlow · Hybrid Grasp Motion Generation</h3>
-            <p class="entry-summary">GraspFlow generates a hand-grasp animation from a single RGB-D image and a natural-language instruction. It uses A* search on a voxel grid to plan a collision-free palm approach, then uses a vision-language-action model to generate finger closure. The system blends the two stages into a single grasp motion.</p>
-          </article>
-          <article class="publication">
-            <p class="entry-meta">2026 Xuanhuai Cup Innovation and Entrepreneurship Competition · Third Prize · Technical Lead</p>
-            <h3>EduClaw · Interactive Educational Robotics for Children</h3>
-            <p class="entry-summary">EduClaw combines a desktop robotic arm, a camera, an agent, and a vision-language-action model. I developed arm control, visual recognition, and task sequencing so the prototype could recognize a Gomoku board, play moves with the arm, and provide real-time feedback.</p>
-          </article>
-        </section>
-
-        <section class="section panel" id="awards" aria-labelledby="awards-title">
-          <h2 id="awards-title">Selected Honors and Awards</h2>
-          <ul class="awards-list">
-            <li>Special Scholarship for Incoming Students, Tianjin University</li>
-            <li>First Prize in the National Finals, Smart Warehousing Innovation Track, 18th National Undergraduate Intelligent Car Competition (2023, core team member)</li>
-            <li>Second Prize, 22nd National College Student Robotics Competition (ROBOCON), “Casting Flowers over Angkor Wat” (2023, team captain)</li>
-            <li>Outstanding Graduate and Exemplary Student Leader, Northeastern University at Qinhuangdao</li>
-          </ul>
-        </section>
-      </main>
-
-      <aside class="section panel experience" id="experience" aria-labelledby="experience-title">
-        <h2 id="experience-title">Education and Research Experience</h2>
-        <ol class="news-list">
-          <li>
-            <p class="experience-date"><time datetime="2025-09">Sep 2025</time> – Present</p>
-            <h3>Tianjin University</h3>
-            <p>Master’s program in Electronic Information, School of Electrical and Information Engineering</p>
+<head>
+<meta charset="utf-8">
+<title>Junliang Zhang | Academic Homepage</title>
+<meta name="description" content="Junliang Zhang is a Ph.D. student in Intelligent Science and Technology at Tianjin University, working on agent-driven embodied intelligence.">
+<meta property="og:locale" content="en-US">
+<meta property="og:site_name" content="Junliang Zhang">
+<meta property="og:title" content="Junliang Zhang">
+<meta property="og:description" content="Junliang Zhang is a Ph.D. student in Intelligent Science and Technology at Tianjin University, working on agent-driven embodied intelligence.">
+<meta property="og:image" content="images/profile.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/fontawesome.css">
+<link rel="stylesheet" href="assets/css/site.css?v=2">
+<script>
+  /* Apply the saved language and colour theme before the body is parsed,
+     so the first paint already has the right values. */
+  (function () {
+    var root = document.documentElement;
+    var lang = null, theme = null;
+    try {
+      lang = localStorage.getItem('site-language');
+      theme = localStorage.getItem('site-theme');
+    } catch (e) {}
+    if (lang !== 'en' && lang !== 'zh-CN') {
+      lang = (navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh-CN' : 'en';
+    }
+    root.lang = lang;
+    root.setAttribute('data-theme', theme === 'dark' ? 'dark' : 'light');
+  })();
+</script>
+</head>
+<body>
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        <ul class="visible-links">
+          <li class="masthead__menu-item masthead__menu-item--lg persist selected"><a href="#top">Junliang Zhang</a></li>
+          <li class="masthead__menu-item"><a href="#about"><span lang="en">About</span><span lang="zh-CN">简介</span></a></li>
+          <li class="masthead__menu-item"><a href="#news"><span lang="en">News</span><span lang="zh-CN">动态</span></a></li>
+          <li class="masthead__menu-item"><a href="#publications"><span lang="en">Publications</span><span lang="zh-CN">论文</span></a></li>
+          <li class="masthead__menu-item"><a href="#projects"><span lang="en">Projects</span><span lang="zh-CN">项目</span></a></li>
+          <li class="masthead__menu-item"><a href="#experience"><span lang="en">Experience</span><span lang="zh-CN">经历</span></a></li>
+          <li class="masthead__menu-item"><a href="#education"><span lang="en">Education</span><span lang="zh-CN">教育</span></a></li>
+          <li class="masthead__menu-item"><a href="#awards"><span lang="en">Awards</span><span lang="zh-CN">荣誉</span></a></li>
+          <li id="lang-toggle" class="masthead__menu-item persist tail">
+            <button type="button" id="lang-btn" aria-label="Switch language / 切换语言">
+              <span lang="en">中文</span><span lang="zh-CN">EN</span>
+            </button>
           </li>
-          <li>
-            <p class="experience-date"><time datetime="2024-11">Nov 2024</time> – <time datetime="2025-08">Aug 2025</time></p>
-            <h3>Tsinghua University Suzhou Automotive Research Institute</h3>
-            <p>Research Intern · SLAM and 3D Gaussian Splatting</p>
-            <p>Worked on a 3D reconstruction and autonomous landing project. I preprocessed and fused multi-sensor data and ran comparative experiments.</p>
+          <li id="theme-toggle" class="masthead__menu-item persist">
+            <button type="button" id="theme-btn" aria-label="Toggle colour theme">
+              <i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true"></i>
+            </button>
           </li>
-          <li>
-            <p class="experience-date"><time datetime="2021-09">Sep 2021</time> – <time datetime="2025-06">Jun 2025</time></p>
-            <h3>Northeastern University</h3>
-            <p>Bachelor’s degree in Communication Engineering · Captain of the Robo-Kong Robotics Lab team</p>
-          </li>
-        </ol>
-      </aside>
+        </ul>
+      </nav>
     </div>
+  </div>
+</div>
 
-    <footer class="site-footer">
-      <p>© 2026 Junliang Zhang <span aria-hidden="true">·</span> <a href="https://github.com/ZheminHuang/academic-homepage-template">Academic Homepage Template</a></p>
-    </footer>
-  </body>
+<div id="main" role="main">
+  <div class="sidebar sticky">
+    <div itemscope itemtype="http://schema.org/Person">
+      <div class="author__avatar">
+        <img src="images/profile.jpg" class="author__avatar" alt="Junliang Zhang" fetchpriority="high">
+      </div>
+      <div class="author__content">
+        <h3 class="author__name">Junliang Zhang</h3>
+        <p class="author__bio">
+          <span lang="en">Ph.D. Student in Intelligent Science and Technology</span>
+          <span lang="zh-CN">智能科学与技术 博士研究生</span>
+        </p>
+      </div>
+      <div class="author__urls-wrapper">
+        <ul class="author__urls social-icons">
+          <li class="author__desktop"><i class="fas fa-fw fa-location-dot icon-pad-right" aria-hidden="true"></i><span lang="en">Tianjin, China</span><span lang="zh-CN">中国 · 天津</span></li>
+          <li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i><span lang="en">Tianjin University</span><span lang="zh-CN">天津大学</span></li>
+          <li><a href="mailto:jlzhang2025@tju.edu.cn"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i><span lang="en">Email</span><span lang="zh-CN">邮箱</span></a></li>
+          <li><a href="https://github.com/Kevin192737"><i class="fab fa-fw fa-github icon-pad-right" aria-hidden="true"></i>GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Junliang Zhang">
+    <meta itemprop="description" content="Ph.D. student in Intelligent Science and Technology at Tianjin University, working on agent-driven embodied intelligence.">
+    <div class="page__inner-wrap">
+      <header id="top">
+        <h1 class="page__title" itemprop="headline">Junliang Zhang</h1>
+      </header>
+      <section class="page__content" itemprop="text">
+        <div class="home">
+
+          <h2 id="about"><span lang="en">About</span><span lang="zh-CN">个人简介</span></h2>
+          <p>
+            <span lang="en">I am a Ph.D. student in <strong>Intelligent Science and Technology</strong> at the <strong>School of Artificial Intelligence, Tianjin University</strong>. My research focuses on <strong>agent-driven embodied intelligence</strong>: how robots can use perception and feedback from their own actions to complete tasks and reuse what they learn.</span>
+            <span lang="zh-CN">我是<strong>天津大学人工智能学院</strong><strong>智能科学与技术</strong>专业博士研究生，研究<strong>智能体驱动的具身智能</strong>：机器人如何利用自身的感知与动作反馈完成任务，并复用已经学到的东西。</span>
+          </p>
+          <p>
+            <span lang="en">I joined Tianjin University in September 2025 in the M.S. program in Electronic Information, and moved to the doctoral program through the M.S.–Ph.D. track. Before that I studied communication engineering at Northeastern University and worked on 3D reconstruction at Tsinghua University's Suzhou Automotive Research Institute.</span>
+            <span lang="zh-CN">我于 2025 年 9 月进入天津大学电子信息专业攻读硕士，并通过硕博连读转入博士阶段。此前我在东北大学学习通信工程，并在清华大学苏州汽车研究院从事三维重建相关研究。</span>
+          </p>
+          <p class="interests">
+            <span class="interests-label"><span lang="en">Research interests</span><span lang="zh-CN">研究兴趣</span></span>
+            <span class="chip"><span lang="en">Embodied Intelligence</span><span lang="zh-CN">具身智能</span></span>
+            <span class="chip"><span lang="en">Robot Learning</span><span lang="zh-CN">机器人学习</span></span>
+            <span class="chip"><span lang="en">3D Scene Understanding</span><span lang="zh-CN">三维场景理解</span></span>
+            <span class="chip"><span lang="en">Grasping and Motion Generation</span><span lang="zh-CN">抓取与运动生成</span></span>
+          </p>
+
+          <h2 id="news"><span lang="en">News</span><span lang="zh-CN">近期动态</span></h2>
+          <ul class="news-list">
+            <li>
+              <span class="news-date"><span lang="en">Dec. 2026</span><span lang="zh-CN">2026.12</span></span>
+              <span class="news-text">
+                <span lang="en">Passed the M.S.–Ph.D. transfer assessment and will formally enter the doctoral program in <strong>September 2027</strong>.</span>
+                <span lang="zh-CN">通过硕博连读考核，将于 <strong>2027 年 9 月</strong>正式进入博士阶段。</span>
+              </span>
+            </li>
+            <li>
+              <span class="news-date"><span lang="en">Nov. 2026</span><span lang="zh-CN">2026.11</span></span>
+              <span class="news-text">
+                <span lang="en"><a href="https://www.preprints.org/manuscript/202611.1563">LoopROS</a>, our embodied recursive self-improvement framework, is out as a preprint and under review at <strong>CVPR 2027</strong>.</span>
+                <span lang="zh-CN">具身递归自我改进框架 <a href="https://www.preprints.org/manuscript/202611.1563">LoopROS</a> 以预印本形式发布，正在 <strong>CVPR 2027</strong> 审稿中。</span>
+              </span>
+            </li>
+            <li>
+              <span class="news-date"><span lang="en">Nov. 2026</span><span lang="zh-CN">2026.11</span></span>
+              <span class="news-text">
+                <span lang="en">Merit Award at the <strong>ZTE Global Elite Challenge</strong>, Embodied Intelligence Finals, with GraspFlow.</span>
+                <span lang="zh-CN">凭 GraspFlow 获<strong>中兴全球精英挑战赛</strong>具身智能总决赛优胜奖。</span>
+              </span>
+            </li>
+            <li>
+              <span class="news-date"><span lang="en">Sep. 2025</span><span lang="zh-CN">2025.09</span></span>
+              <span class="news-text">
+                <span lang="en">Started my graduate studies at <strong>Tianjin University</strong>.</span>
+                <span lang="zh-CN">进入<strong>天津大学</strong>开始研究生阶段学习。</span>
+              </span>
+            </li>
+          </ul>
+
+          <h2 id="publications"><span lang="en">Publications</span><span lang="zh-CN">论文成果</span></h2>
+          <p class="section-note">
+            <span lang="en">† Equal contribution.</span>
+            <span lang="zh-CN">† 表示共同一作。</span>
+          </p>
+
+          <div class="paper no-media">
+            <div class="paper-body">
+              <span class="venue">
+                <span lang="en">Preprint · Under review at CVPR 2027</span>
+                <span lang="zh-CN">预印本 · CVPR 2027 审稿中</span>
+              </span>
+              <h3><a href="https://www.preprints.org/manuscript/202611.1563">LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints</a></h3>
+              <p class="authors">Meilin Suo<sup>†</sup>, Jun Xie<sup>†</sup>, <strong>Junliang Zhang<sup>†</sup></strong>, Huanxu Lin, Yangguang Sun, Zechen Bai, Xiaoguang Ma</p>
+              <p class="desc">
+                <span lang="en">LoopROS is a recursive self-improvement framework designed for deployment on physical robots. It uses in-context learning to apply logical constraints when selecting trajectory segments, evaluating outcomes, and reusing experience, tuning trajectories segment by segment to reduce accumulated execution error. Evaluated on the RoboDojo benchmark and in experiments with real robots.</span>
+                <span lang="zh-CN">LoopROS 是一个面向真机部署的递归自我改进框架。它利用上下文学习，在选择轨迹片段、评估结果与复用经验时施加逻辑约束，逐段调整轨迹以降低累积执行误差。在 RoboDojo 基准和真机实验中完成了验证。</span>
+              </p>
+              <p class="links">
+                <a class="link-btn" href="https://www.preprints.org/manuscript/202611.1563"><i class="fas fa-file-lines" aria-hidden="true"></i><span lang="en">Preprint</span><span lang="zh-CN">预印本</span></a>
+              </p>
+            </div>
+          </div>
+
+          <div class="paper no-media">
+            <div class="paper-body">
+              <span class="venue">
+                <span lang="en">Under review · ICRA 2027 · First author</span>
+                <span lang="zh-CN">审稿中 · ICRA 2027 · 第一作者</span>
+              </span>
+              <h3>Aerial 3D-SGAgent: A Scene-Graph Agent Harness for Aerial 3D Visual Question Answering</h3>
+              <p class="desc">
+                <span lang="en">Aerial 3D-SGAgent uses a queryable 3D scene graph for visual question answering from UAV observations. The agent queries the graph and computes poses as needed to give a vision-language model geometric evidence that can be independently recomputed. Evaluated on the public UAVScenes dataset and on flight data collected with our own platform.</span>
+                <span lang="zh-CN">Aerial 3D-SGAgent 使用可查询的三维场景图完成无人机视角的视觉问答。智能体按需查询场景图并计算位姿，为视觉语言模型提供可独立复算的几何证据。在公开数据集 UAVScenes 与自采飞行数据上完成了评测。</span>
+              </p>
+            </div>
+          </div>
+
+          <h2 id="projects"><span lang="en">Projects</span><span lang="zh-CN">研究项目</span></h2>
+
+          <div class="project">
+            <div class="project-body">
+              <div class="project-head">
+                <h3><span lang="en">GraspFlow · Hybrid Grasp Motion Generation</span><span lang="zh-CN">GraspFlow · 混合式抓取动作生成</span></h3>
+                <span class="date">2026</span>
+              </div>
+              <span class="prize">
+                <span lang="en">ZTE Global Elite Challenge · Merit Award, Embodied Intelligence Finals</span>
+                <span lang="zh-CN">中兴全球精英挑战赛 · 具身智能总决赛 · 优胜奖</span>
+              </span>
+              <p class="desc">
+                <span lang="en">GraspFlow generates a hand-grasp animation from a single RGB-D image and a natural-language instruction. It uses A* search on a voxel grid to plan a collision-free palm approach, then a vision-language-action model to generate finger closure, blending the two stages into a single grasp motion.</span>
+                <span lang="zh-CN">GraspFlow 从单张 RGB-D 图像和自然语言指令生成手部抓取动画：先在体素栅格上用 A* 搜索规划无碰撞的手掌接近路径，再由视觉-语言-动作模型生成手指闭合，两阶段融合为一段完整的抓取动作。</span>
+              </p>
+              <p class="stack">
+                <span lang="en">A* Search · VLA Model · RGB-D Perception</span>
+                <span lang="zh-CN">A* 搜索 · VLA 模型 · RGB-D 感知</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="project">
+            <div class="project-body">
+              <div class="project-head">
+                <h3><span lang="en">EduClaw · Interactive Educational Robotics for Children</span><span lang="zh-CN">EduClaw · 面向儿童的交互式教育机器人</span></h3>
+                <span class="date">2026</span>
+              </div>
+              <span class="prize">
+                <span lang="en">Xuanhuai Cup Innovation and Entrepreneurship Competition · Third Prize · Technical Lead</span>
+                <span lang="zh-CN">宣怀杯创新创业大赛 · 三等奖 · 技术负责人</span>
+              </span>
+              <p class="desc">
+                <span lang="en">EduClaw combines a desktop robotic arm, a camera, an agent, and a vision-language-action model. I developed arm control, visual recognition, and task sequencing so the prototype could recognize a Gomoku board, play moves with the arm, and give real-time feedback.</span>
+                <span lang="zh-CN">EduClaw 由桌面机械臂、相机、智能体与视觉-语言-动作模型组成。我负责机械臂控制、视觉识别与任务编排，使原型能够识别五子棋棋盘、用机械臂落子并实时反馈。</span>
+              </p>
+              <p class="stack">
+                <span lang="en">Robotic Arm · VLA Model · Task Sequencing</span>
+                <span lang="zh-CN">机械臂 · VLA 模型 · 任务编排</span>
+              </p>
+            </div>
+          </div>
+
+          <h2 id="experience"><span lang="en">Experience</span><span lang="zh-CN">实习经历</span></h2>
+
+          <div class="entry">
+            <div class="entry-logo"><span class="text-logo">THU</span></div>
+            <div class="entry-body">
+              <div class="entry-head">
+                <h3><span lang="en">Tsinghua University Suzhou Automotive Research Institute</span><span lang="zh-CN">清华大学苏州汽车研究院</span></h3>
+                <span class="date"><span lang="en">11 / 2024 – 08 / 2025</span><span lang="zh-CN">2024.11 – 2025.08</span></span>
+              </div>
+              <p class="role">
+                <span lang="en">Research Intern</span>
+                <span lang="zh-CN">研究实习生</span>
+              </p>
+              <p class="desc">
+                <span lang="en">Worked on a 3D reconstruction and autonomous landing project. I preprocessed and fused multi-sensor data, and ran comparative experiments on SLAM and 3D Gaussian Splatting.</span>
+                <span lang="zh-CN">参与三维重建与自主降落项目，负责多传感器数据的预处理与融合，并开展 SLAM 与三维高斯泼溅的对比实验。</span>
+              </p>
+            </div>
+          </div>
+
+          <h2 id="education"><span lang="en">Education</span><span lang="zh-CN">教育背景</span></h2>
+
+          <div class="entry">
+            <div class="entry-logo"><span class="text-logo">TJU</span></div>
+            <div class="entry-body">
+              <div class="entry-head">
+                <h3><span lang="en">Tianjin University</span><span lang="zh-CN">天津大学</span></h3>
+                <span class="date"><span lang="en">09 / 2025 – Present</span><span lang="zh-CN">2025.09 – 至今</span></span>
+              </div>
+              <p class="desc">
+                <span lang="en">Ph.D. in Intelligent Science and Technology · School of Artificial Intelligence <span class="muted">(from 09/2027)</span></span>
+                <span lang="zh-CN">智能科学与技术 博士 · 人工智能学院 <span class="muted">（2027.09 起）</span></span>
+              </p>
+              <p class="desc">
+                <span lang="en">M.S. in Electronic Information · School of Electrical and Information Engineering <span class="muted">(09/2025 – 08/2027)</span></span>
+                <span lang="zh-CN">电子信息 硕士 · 电气自动化与信息工程学院 <span class="muted">（2025.09 – 2027.08）</span></span>
+              </p>
+            </div>
+          </div>
+
+          <div class="entry">
+            <div class="entry-logo"><span class="text-logo">NEU</span></div>
+            <div class="entry-body">
+              <div class="entry-head">
+                <h3><span lang="en">Northeastern University</span><span lang="zh-CN">东北大学</span></h3>
+                <span class="date"><span lang="en">09 / 2021 – 06 / 2025</span><span lang="zh-CN">2021.09 – 2025.06</span></span>
+              </div>
+              <p class="desc">
+                <span lang="en">B.Eng. in Communication Engineering · Captain of the Robo-Kong Robotics Lab team</span>
+                <span lang="zh-CN">通信工程 学士 · Robo-Kong 机器人实验室队长</span>
+              </p>
+            </div>
+          </div>
+
+          <h2 id="awards"><span lang="en">Awards &amp; Honors</span><span lang="zh-CN">奖项荣誉</span></h2>
+          <ul class="awards">
+            <li><span class="news-date">2026</span><span>
+              <span lang="en">Merit Award, ZTE Global Elite Challenge, Embodied Intelligence Finals</span>
+              <span lang="zh-CN">中兴全球精英挑战赛 · 具身智能总决赛 · 优胜奖</span>
+            </span></li>
+            <li><span class="news-date">2026</span><span>
+              <span lang="en">Third Prize, Xuanhuai Cup Innovation and Entrepreneurship Competition · Technical Lead</span>
+              <span lang="zh-CN">宣怀杯创新创业大赛 · 三等奖 · 技术负责人</span>
+            </span></li>
+            <li><span class="news-date">2025</span><span>
+              <span lang="en">Special Scholarship for Incoming Students, Tianjin University</span>
+              <span lang="zh-CN">天津大学新生特等奖学金</span>
+            </span></li>
+            <li><span class="news-date">2025</span><span>
+              <span lang="en">Outstanding Graduate and Exemplary Student Leader, Northeastern University at Qinhuangdao</span>
+              <span lang="zh-CN">东北大学秦皇岛分校 · 优秀毕业生、优秀学生干部</span>
+            </span></li>
+            <li><span class="news-date">2023</span><span>
+              <span lang="en">First Prize, National Finals, Smart Warehousing Track, 18th National Undergraduate Intelligent Car Competition</span>
+              <span lang="zh-CN">第十八届全国大学生智能汽车竞赛 · 智慧仓储组 · 全国总决赛一等奖</span>
+            </span></li>
+            <li><span class="news-date">2023</span><span>
+              <span lang="en">Second Prize, 22nd National College Student Robotics Competition (ROBOCON) · Team Captain</span>
+              <span lang="zh-CN">第二十二届全国大学生机器人大赛 ROBOCON · 二等奖 · 队长</span>
+            </span></li>
+          </ul>
+
+        </div>
+      </section>
+    </div>
+  </article>
+</div>
+
+<div class="page__footer">
+  <footer>
+    <div class="page__footer-follow">
+      <ul class="social-icons">
+        <li><strong><span lang="en">Follow:</span><span lang="zh-CN">关注：</span></strong></li>
+        <li><a href="https://github.com/Kevin192737"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+      </ul>
+    </div>
+    <div class="page__footer-copyright">
+      <span lang="en">&copy; 2026 Junliang Zhang. Built on <a href="https://github.com/academicpages/academicpages.github.io">Academic Pages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/">Minimal Mistakes</a> (MIT License).</span>
+      <span lang="zh-CN">&copy; 2026 张钧亮。基于 <a href="https://github.com/academicpages/academicpages.github.io">Academic Pages</a>（<a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/">Minimal Mistakes</a> 的分支）搭建，MIT 许可。</span>
+    </div>
+  </footer>
+</div>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+
+    var langBtn = document.getElementById('lang-btn');
+    if (langBtn) {
+      langBtn.addEventListener('click', function () {
+        var next = root.lang === 'zh-CN' ? 'en' : 'zh-CN';
+        root.lang = next;
+        try { localStorage.setItem('site-language', next); } catch (e) {}
+      });
+    }
+
+    var themeBtn = document.getElementById('theme-btn');
+    var themeIcon = document.getElementById('theme-icon');
+    function syncThemeIcon() {
+      var dark = root.getAttribute('data-theme') === 'dark';
+      themeIcon.className = dark ? 'fa-solid fa-moon' : 'fa-solid fa-sun';
+      themeBtn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    }
+    if (themeBtn) {
+      syncThemeIcon();
+      themeBtn.addEventListener('click', function () {
+        var dark = root.getAttribute('data-theme') === 'dark';
+        root.setAttribute('data-theme', dark ? 'light' : 'dark');
+        try { localStorage.setItem('site-theme', dark ? 'light' : 'dark'); } catch (e) {}
+        syncThemeIcon();
+      });
+    }
+  })();
+</script>
+</body>
 </html>

@@ -1,6 +1,13 @@
 MIT License
 
-Copyright (c) 2026 Zhemin Huang
+Copyright (c) 2016 Michael Rose
+Copyright (c) Academic Pages contributors
+Copyright (c) 2026 Junliang Zhang
+
+This site is built on Academic Pages, a fork of the Minimal Mistakes Jekyll
+theme; the stylesheet in assets/css/ and the icon font in assets/webfonts/
+come from that project and are used under the MIT License below. The page
+content (index.html, images/) belongs to Junliang Zhang.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
