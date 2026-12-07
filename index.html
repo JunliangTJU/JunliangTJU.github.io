@@ -24,7 +24,9 @@
       theme = localStorage.getItem('site-theme');
     } catch (e) {}
     if (lang !== 'en' && lang !== 'zh-CN') {
-      lang = (navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh-CN' : 'en';
+      /* English is the default for first-time visitors; the switch below
+         remembers whatever they pick instead. */
+      lang = 'en';
     }
     root.lang = lang;
     root.setAttribute('data-theme', theme === 'dark' ? 'dark' : 'light');
