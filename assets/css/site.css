@@ -68,6 +68,28 @@ html[data-theme=dark] .sidebar .author__bio + .author__bio {
   grid-template-columns: 1fr;
 }
 
+/* The paper thumbnail is a wide overview figure, so give the media column a
+   little more width and height than the template default. Scoped to the
+   two-column layout so the stacked mobile view stays full width. */
+@media (min-width: 761px) {
+  .home .paper {
+    grid-template-columns: 36% 1fr;
+  }
+}
+
+.home .paper-media img {
+  height: 180px;
+  padding: 4px;
+}
+
+/* Stacked layout: let the figure use the full column width instead of being
+   letterboxed inside a fixed-height box. */
+@media (max-width: 760px) {
+  .home .paper-media img {
+    height: auto;
+  }
+}
+
 /* Project name that sits between the role line and the description inside an
    experience entry. */
 .home .project-title {
